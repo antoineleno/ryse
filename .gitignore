@@ -13,8 +13,6 @@ dist-ssr
 *.local
 .venv
 .pydeps
-public/images
-
 
 # Editor directories and files
 .vscode/*
@@ -27,9 +25,7 @@ public/images
 *.sln
 *.sw?
 
-.venv
-public/images
-.pydeps
-
-# Local reference extracts
+# Local scratch / reference extracts (vite publicDir is static/)
 .ref-*
+tmp-*
+public/

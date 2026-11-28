@@ -16,8 +16,8 @@ export function HomeHero() {
       <HomeReveal className="home-hero__media" delay={0.04} tone="media">
         <img
           className="home-hero__img"
-          src="/media/home-landscape.jpg?v=lagos2"
-          alt="Advisory team in a strategic meeting in West Africa"
+          src="/media/home-landscape.jpg?v=final2"
+          alt="Three professionals in suits seated at a meeting table"
           decoding="async"
           fetchPriority="high"
         />
