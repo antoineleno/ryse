@@ -3,6 +3,7 @@ import {
   CountryCodeSelect,
   CountrySelect,
 } from '../components/CountryCodeSelect'
+import { FormSelect } from '../components/FormSelect'
 import {
   HomeItem,
   HomeReveal,
@@ -230,39 +231,30 @@ export function Experts() {
                   />
                 </div>
                 <div>
-                  <label htmlFor="x-sector">
+                  <label id="x-sector-label">
                     {e.fields.mainField} <span className="req">*</span>
                   </label>
-                  <select id="x-sector" name="field" defaultValue="" required>
-                    <option value="" disabled>
-                      {e.fields.choose}
-                    </option>
-                    {e.fieldOptions.map((opt) => (
-                      <option key={opt} value={opt}>
-                        {opt}
-                      </option>
-                    ))}
-                  </select>
+                  <FormSelect
+                    name="field"
+                    label={e.fields.mainField}
+                    placeholder={e.fields.choose}
+                    options={e.fieldOptions}
+                    required
+                    className="ct-code--wide"
+                  />
                 </div>
                 <div>
-                  <label htmlFor="x-exp">
+                  <label id="x-exp-label">
                     {e.fields.years} <span className="req">*</span>
                   </label>
-                  <select
-                    id="x-exp"
+                  <FormSelect
                     name="experience"
-                    defaultValue=""
+                    label={e.fields.years}
+                    placeholder={e.fields.choose}
+                    options={e.yearOptions}
                     required
-                  >
-                    <option value="" disabled>
-                      {e.fields.choose}
-                    </option>
-                    {e.yearOptions.map((opt) => (
-                      <option key={opt} value={opt}>
-                        {opt}
-                      </option>
-                    ))}
-                  </select>
+                    className="ct-code--wide"
+                  />
                 </div>
                 <div>
                   <label htmlFor="x-cty">

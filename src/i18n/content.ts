@@ -1082,7 +1082,7 @@ export const content: Record<Lang, Content> = {
     },
     about: {
       eyebrow: 'À propos de RYSE',
-      title: 'Un partenaire stratégique dans un monde qui change.',
+      title: 'Un partenaire stratégique face au changement.',
       intro:
         'RYSE est un cabinet de conseil stratégique et de coopération internationale implanté en Guinée et au Togo, avec une perspective régionale sur l’Afrique de l’Ouest.',
       storyLabel: 'Notre histoire',
@@ -1111,7 +1111,7 @@ export const content: Record<Lang, Content> = {
       values: [
         {
           title: 'Prospective',
-          body: 'Anticiper le changement et regarder au delà de l’horizon immédiat.',
+          body: 'Anticiper le changement au delà de l’horizon immédiat.',
         },
         {
           title: 'Rigueur',

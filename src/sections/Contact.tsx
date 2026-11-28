@@ -1,5 +1,6 @@
 import { useState, type FormEvent } from 'react'
 import { CountryCodeSelect } from '../components/CountryCodeSelect'
+import { FormSelect } from '../components/FormSelect'
 import {
   HomeItem,
   HomeReveal,
@@ -176,44 +177,30 @@ export function Contact() {
                   </div>
                 </div>
                 <div>
-                  <label htmlFor="ct-industry">
+                  <label id="ct-industry-label">
                     {c.fields.industry} <span className="req">*</span>
                   </label>
-                  <select
-                    id="ct-industry"
+                  <FormSelect
                     name="industry"
-                    defaultValue=""
+                    label={c.fields.industry}
+                    placeholder={c.fields.choose}
+                    options={c.industries}
                     required
-                  >
-                    <option value="" disabled>
-                      {c.fields.choose}
-                    </option>
-                    {c.industries.map((opt) => (
-                      <option key={opt} value={opt}>
-                        {opt}
-                      </option>
-                    ))}
-                  </select>
+                    className="ct-code--wide"
+                  />
                 </div>
                 <div>
-                  <label htmlFor="ct-subject">
+                  <label id="ct-subject-label">
                     {c.fields.subject} <span className="req">*</span>
                   </label>
-                  <select
-                    id="ct-subject"
+                  <FormSelect
                     name="subject"
-                    defaultValue=""
+                    label={c.fields.subject}
+                    placeholder={c.fields.choose}
+                    options={c.subjects}
                     required
-                  >
-                    <option value="" disabled>
-                      {c.fields.choose}
-                    </option>
-                    {c.subjects.map((opt) => (
-                      <option key={opt} value={opt}>
-                        {opt}
-                      </option>
-                    ))}
-                  </select>
+                    className="ct-code--wide"
+                  />
                 </div>
                 <div className="ct-fields__full">
                   <label htmlFor="ct-message">
