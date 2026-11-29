@@ -12,14 +12,25 @@ export function Board() {
   return (
     <div className="board-page">
       <section className="bd-hero" aria-label={b.eyebrow}>
-        <div className="bd-hero__mast">
+        <HomeReveal className="bd-hero__media" delay={0.06} tone="media">
+          <img
+            className="bd-hero__img"
+            src="/media/board-hero.jpg"
+            alt=""
+            aria-hidden="true"
+            decoding="async"
+            fetchPriority="high"
+          />
+        </HomeReveal>
+
+        <div className="bd-hero__chamber">
           <HomeStagger className="bd-hero__copy">
             <HomeItem
               index={0}
               as="p"
               className="bd-hero__eyebrow"
               tone="soft"
-              baseDelay={0.06}
+              baseDelay={0.1}
               stagger={0.08}
               eager
             >
@@ -31,7 +42,7 @@ export function Board() {
                 index={1}
                 as="span"
                 className="bd-hero__line"
-                baseDelay={0.08}
+                baseDelay={0.12}
                 stagger={0.1}
                 eager
               >
@@ -41,7 +52,7 @@ export function Board() {
                 index={2}
                 as="span"
                 className="bd-hero__line is-accent"
-                baseDelay={0.08}
+                baseDelay={0.12}
                 stagger={0.1}
                 eager
               >
@@ -54,7 +65,7 @@ export function Board() {
               as="span"
               className="bd-hero__rule"
               tone="rule"
-              baseDelay={0.32}
+              baseDelay={0.36}
               eager
               aria-hidden
             />
@@ -64,25 +75,20 @@ export function Board() {
               as="p"
               className="bd-hero__body"
               tone="soft"
-              baseDelay={0.18}
+              baseDelay={0.22}
               stagger={0.08}
               eager
             >
               {b.subtitle}
             </HomeItem>
           </HomeStagger>
+
+          <span className="bd-hero__corner" aria-hidden="true" />
         </div>
 
-        <HomeReveal className="bd-hero__rail" delay={0.14} tone="media">
-          <img
-            className="bd-hero__rail-img"
-            src="/media/board-hero.jpg"
-            alt=""
-            aria-hidden="true"
-            decoding="async"
-            fetchPriority="high"
-          />
-        </HomeReveal>
+        <div className="bd-hero__fillet" aria-hidden="true" />
+        <span className="bd-hero__edge bd-hero__edge--v" aria-hidden="true" />
+        <span className="bd-hero__edge bd-hero__edge--h" aria-hidden="true" />
       </section>
 
       <section className="ab-board" id="team">

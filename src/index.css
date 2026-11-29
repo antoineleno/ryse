@@ -6596,9 +6596,12 @@ input:focus,select:focus,textarea:focus{outline:2px solid #A9824F;outline-offset
   color: var(--color-ink2);
 }
 
-/* Board page — mast + dominant photographic plane */
+/* Board page — ivory chamber cut into a full-bleed boardroom plane */
 .board-page {
   --bd-gutter: max(20px, env(safe-area-inset-left, 0px));
+  --bd-header: 73px;
+  --bd-chamber-w: min(54vw, 640px);
+  --bd-chamber-h: min(46vh, 420px);
   background: var(--color-ivory);
 }
 
@@ -6614,40 +6617,53 @@ input:focus,select:focus,textarea:focus{outline:2px solid #A9824F;outline-offset
   overflow: hidden;
   display: flex;
   flex-direction: column;
-  background: var(--color-ivory);
+  background: var(--color-sand2);
   color: var(--color-ink);
-  /* Lock to first content viewport (below fixed 73px header) */
-  height: calc(100svh - 73px);
+  height: calc(100svh - var(--bd-header));
   min-height: 560px;
-  max-height: 900px;
+  max-height: 920px;
 }
 
-.bd-hero__mast {
+/* Full-bleed photographic field */
+.bd-hero__media {
+  position: relative;
+  z-index: 0;
+  order: 2;
+  flex: 1 1 auto;
+  min-height: 0;
+  width: 100%;
+  overflow: hidden;
+  background: var(--color-sand2);
+}
+
+.bd-hero__img {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 64%;
+  transform: scale(1.04);
+  transform-origin: 55% 60%;
+}
+
+/* Ivory chamber — holds type; on desktop becomes the L cutout */
+.bd-hero__chamber {
   position: relative;
   z-index: 2;
+  order: 1;
   box-sizing: border-box;
   flex: 0 0 auto;
   display: flex;
   align-items: flex-end;
-  padding: 24px var(--bd-gutter) 20px;
-}
-
-@media (min-width: 768px) {
-  .bd-hero__mast {
-    padding: 28px var(--bd-gutter) 24px;
-  }
-}
-
-@media (min-width: 1100px) {
-  .bd-hero__mast {
-    padding: 32px max(28px, calc((100vw - 1200px) / 2)) 28px;
-  }
+  padding: 28px var(--bd-gutter) 24px;
+  background: var(--color-ivory);
 }
 
 .bd-hero__copy {
   width: 100%;
-  max-width: 1200px;
-  margin-inline: auto;
+  max-width: 40rem;
   min-width: 0;
 }
 
@@ -6676,7 +6692,7 @@ input:focus,select:focus,textarea:focus{outline:2px solid #A9824F;outline-offset
   display: flex;
   flex-direction: column;
   gap: 0.02em;
-  margin: 12px 0 0;
+  margin: 14px 0 0;
   width: max-content;
   max-width: 100%;
 }
@@ -6686,9 +6702,9 @@ input:focus,select:focus,textarea:focus{outline:2px solid #A9824F;outline-offset
   width: max-content;
   max-width: 100%;
   font-family: var(--font-display);
-  font-size: clamp(2.4rem, 7.6vw, 4.85rem);
+  font-size: clamp(2.35rem, 8vw, 3.4rem);
   font-weight: 500;
-  line-height: 1.02;
+  line-height: 1.03;
   letter-spacing: -0.032em;
   color: var(--color-ink);
   white-space: nowrap;
@@ -6702,6 +6718,7 @@ input:focus,select:focus,textarea:focus{outline:2px solid #A9824F;outline-offset
   .bd-hero__line {
     white-space: normal;
     text-wrap: balance;
+    font-size: clamp(2.1rem, 9.5vw, 2.6rem);
   }
 }
 
@@ -6715,40 +6732,232 @@ input:focus,select:focus,textarea:focus{outline:2px solid #A9824F;outline-offset
   display: block;
   width: 3.5rem;
   height: 1px;
-  margin: 20px 0 0;
-  background: color-mix(in srgb, var(--color-bronze) 60%, transparent);
+  margin: 18px 0 0;
+  background: color-mix(in srgb, var(--color-bronze) 65%, transparent);
   transform-origin: left center;
 }
 
 .bd-hero__body {
   margin: 16px 0 0;
-  max-width: 42ch;
+  max-width: 38ch;
   font-family: var(--font-sans);
   font-size: clamp(15px, 2.1vw, 16.5px);
   line-height: 1.65;
   color: var(--color-ink2);
 }
 
-/* Dominant photographic plane — absolute fill so intrinsic img size cannot inflate layout */
-.bd-hero__rail {
-  position: relative;
-  z-index: 1;
-  flex: 1 1 auto;
-  min-height: 0;
-  width: 100%;
-  overflow: hidden;
-  background: var(--color-sand2);
-  border-top: 1px solid color-mix(in srgb, var(--color-ink) 8%, transparent);
+/* Architectural accents — desktop only */
+.bd-hero__corner,
+.bd-hero__edge,
+.bd-hero__fillet {
+  display: none;
 }
 
-.bd-hero__rail-img {
-  position: absolute;
-  inset: 0;
-  display: block;
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  object-position: center 68%;
+/*
+ * Desktop: ivory L-cut into a full-bleed boardroom.
+ * Chamber (top-left) + narrow left fillet to the floor = architecture, not a floating card.
+ * Distinct from Home (Home = tall sheared rail + bottom plinth).
+ */
+@media (min-width: 960px) {
+  .bd-hero {
+    display: block;
+    --bd-chamber-w: clamp(30rem, 48vw, 38rem);
+    --bd-chamber-h: clamp(17.5rem, 44vh, 23.5rem);
+    --bd-fillet: clamp(2.25rem, 3.2vw, 3.25rem);
+  }
+
+  .bd-hero__media {
+    position: absolute;
+    inset: 0;
+    order: unset;
+    flex: none;
+    width: auto;
+    height: auto;
+    min-height: 0;
+  }
+
+  .bd-hero__img {
+    object-position: 58% 55%;
+    filter: saturate(0.94) contrast(1.03);
+    animation: bd-hero-drift 18s ease-in-out infinite alternate;
+  }
+
+  .bd-hero__fillet {
+    display: block;
+    position: absolute;
+    z-index: 1;
+    top: 0;
+    left: 0;
+    bottom: 0;
+    width: var(--bd-fillet);
+    background: var(--color-ivory);
+    animation: bd-hero-chamber 0.95s cubic-bezier(0.22, 1, 0.36, 1) both;
+  }
+
+  .bd-hero__chamber {
+    position: absolute;
+    z-index: 2;
+    top: 0;
+    left: 0;
+    order: unset;
+    width: var(--bd-chamber-w);
+    height: var(--bd-chamber-h);
+    padding:
+      clamp(40px, 6vh, 60px)
+      clamp(32px, 3.2vw, 48px)
+      clamp(30px, 4vh, 42px)
+      max(32px, calc((100vw - 1200px) / 2 + 12px));
+    display: flex;
+    align-items: flex-end;
+    background: var(--color-ivory);
+    border-right: 1px solid color-mix(in srgb, var(--color-ink) 7%, transparent);
+    border-bottom: 1px solid color-mix(in srgb, var(--color-ink) 7%, transparent);
+    animation: bd-hero-chamber 0.95s cubic-bezier(0.22, 1, 0.36, 1) both;
+  }
+
+  .bd-hero__copy {
+    max-width: none;
+  }
+
+  .bd-hero__title {
+    margin-top: 16px;
+  }
+
+  .bd-hero__line {
+    font-size: clamp(2.7rem, 3.6vw, 3.95rem);
+    line-height: 1.02;
+  }
+
+  .bd-hero__rule {
+    margin-top: 22px;
+  }
+
+  .bd-hero__body {
+    margin-top: 18px;
+    max-width: 34ch;
+    font-size: 1.02rem;
+    line-height: 1.7;
+  }
+
+  .bd-hero__corner {
+    display: block;
+    position: absolute;
+    right: 20px;
+    bottom: 20px;
+    width: 16px;
+    height: 16px;
+    border-right: 1px solid color-mix(in srgb, var(--color-bronze) 75%, transparent);
+    border-bottom: 1px solid color-mix(in srgb, var(--color-bronze) 75%, transparent);
+    animation: bd-hero-corner 0.7s cubic-bezier(0.22, 1, 0.36, 1) 0.55s both;
+  }
+
+  .bd-hero__edge {
+    display: block;
+    position: absolute;
+    z-index: 3;
+    background: color-mix(in srgb, var(--color-bronzel) 80%, transparent);
+    pointer-events: none;
+  }
+
+  .bd-hero__edge--v {
+    top: 12%;
+    left: var(--bd-chamber-w);
+    width: 1px;
+    height: calc(var(--bd-chamber-h) * 0.76);
+    transform: translateX(-0.5px);
+    animation: bd-hero-edge-v 0.85s cubic-bezier(0.22, 1, 0.36, 1) 0.35s both;
+  }
+
+  .bd-hero__edge--h {
+    top: var(--bd-chamber-h);
+    left: var(--bd-fillet);
+    width: calc(var(--bd-chamber-w) - var(--bd-fillet));
+    height: 1px;
+    transform: translateY(-0.5px);
+    animation: bd-hero-edge-h 0.85s cubic-bezier(0.22, 1, 0.36, 1) 0.42s both;
+  }
+}
+
+@media (min-width: 1280px) {
+  .bd-hero {
+    --bd-chamber-w: clamp(34rem, 46vw, 42rem);
+    --bd-chamber-h: clamp(18.5rem, 42vh, 25rem);
+    --bd-fillet: 3.25rem;
+  }
+
+  .bd-hero__line {
+    font-size: clamp(3.05rem, 3.45vw, 4.25rem);
+  }
+}
+
+@keyframes bd-hero-chamber {
+  from {
+    opacity: 0;
+    transform: translate3d(-18px, 0, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@keyframes bd-hero-drift {
+  from {
+    transform: scale(1.04) translate3d(0, 0, 0);
+  }
+  to {
+    transform: scale(1.08) translate3d(-1.2%, -0.6%, 0);
+  }
+}
+
+@keyframes bd-hero-corner {
+  from {
+    opacity: 0;
+    transform: translate3d(6px, 6px, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@keyframes bd-hero-edge-v {
+  from {
+    opacity: 0;
+    transform: translateX(-0.5px) scaleY(0);
+    transform-origin: top center;
+  }
+  to {
+    opacity: 1;
+    transform: translateX(-0.5px) scaleY(1);
+    transform-origin: top center;
+  }
+}
+
+@keyframes bd-hero-edge-h {
+  from {
+    opacity: 0;
+    transform: translateY(-0.5px) scaleX(0);
+    transform-origin: left center;
+  }
+  to {
+    opacity: 1;
+    transform: translateY(-0.5px) scaleX(1);
+    transform-origin: left center;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .bd-hero__img,
+  .bd-hero__chamber,
+  .bd-hero__corner,
+  .bd-hero__edge {
+    animation: none !important;
+  }
+
+  .bd-hero__img {
+    transform: none;
+  }
 }
 
 .ab-board#team {
