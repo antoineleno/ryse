@@ -251,6 +251,68 @@ export function Expertise() {
         </div>
       </section>
 
+      {/* Approach */}
+      <section className="ab-approach" id="approach">
+        <div className="wrap">
+          <div className="ab-approach__intro">
+            <HomeStagger className="ab-approach__intro-main">
+              <HomeItem
+                index={0}
+                as="p"
+                className="ex-eyebrow"
+                tone="soft"
+                baseDelay={0.05}
+                stagger={0.09}
+              >
+                {e.approachLabel}
+              </HomeItem>
+              <HomeItem
+                index={1}
+                as="h2"
+                className="ab-approach__title"
+                baseDelay={0.05}
+                stagger={0.09}
+              >
+                {e.approachTitle}
+              </HomeItem>
+              <HomeItem
+                index={2}
+                as="span"
+                className="ex-rule"
+                tone="rule"
+                baseDelay={0.22}
+              />
+            </HomeStagger>
+            <HomeReveal
+              className="ab-approach__intro-aside"
+              delay={0.16}
+              tone="soft"
+            >
+              <p className="ab-approach__lead">{e.approachLead}</p>
+            </HomeReveal>
+          </div>
+
+          <ol className="ab-approach__list">
+            {e.approachSteps.map((step, i) => (
+              <HomeItem
+                key={step.num}
+                as="li"
+                className={`ab-approach__box${i === 0 ? ' is-first' : ''}`}
+                index={i}
+                baseDelay={0.06}
+                stagger={0.08}
+              >
+                <span className="ab-approach__num" aria-hidden="true">
+                  {step.num}
+                </span>
+                <h3 className="ab-approach__name">{step.title}</h3>
+                <p className="ab-approach__body">{step.body}</p>
+              </HomeItem>
+            ))}
+          </ol>
+        </div>
+      </section>
+
       {/* Clients + CTA */}
       <section className="ex-clients">
         <div className="wrap ex-clients__grid">

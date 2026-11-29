@@ -14,10 +14,8 @@ export function Home() {
   const { t } = useLanguage()
   const h = t.home
   const about = t.about
-  const expertise = t.expertise
   const sectors = t.sectors
   const projects = t.projects
-  const experts = t.experts
   const featured = projects.featured
 
   return (
@@ -82,59 +80,8 @@ export function Home() {
         </div>
       </HomeSection>
 
-      {/* Expertise */}
-      <HomeSection className="border-t border-rule bg-sand2" id="expertise">
-        <div className="home-focus">
-          <div className="wrap home-focus__grid">
-            <HomeStagger className="home-focus__intro">
-              <HomeItem index={0} as="p" className="eyebrow" tone="soft">
-                {expertise.eyebrow}
-              </HomeItem>
-              <HomeItem index={1} as="h2" className="home-focus__title">
-                {expertise.leadingTitle}
-              </HomeItem>
-              <HomeItem index={2} as="p" className="home-focus__body">
-                {expertise.leadingBody}
-              </HomeItem>
-              <HomeItem
-                index={3}
-                as="span"
-                tone="rule"
-                className="home-focus__rule"
-                aria-hidden
-              />
-              <HomeItem index={4}>
-                <Link to={routes.expertise} className="home-focus__cta">
-                  {h.expertiseCta}
-                </Link>
-              </HomeItem>
-            </HomeStagger>
-
-            <HomeStagger as="ol" className="home-focus__list">
-              {expertise.practices.map((practice, i) => (
-                <HomeItem
-                  key={practice.title}
-                  index={i}
-                  stagger={0.09}
-                  as="li"
-                  className="home-focus__item"
-                >
-                  <span className="home-focus__num">
-                    {String(i + 1).padStart(2, '0')}
-                  </span>
-                  <div className="home-focus__copy">
-                    <h3 className="home-focus__item-title">{practice.title}</h3>
-                    <p className="home-focus__item-body">{practice.body}</p>
-                  </div>
-                </HomeItem>
-              ))}
-            </HomeStagger>
-          </div>
-        </div>
-      </HomeSection>
-
       {/* Sectors */}
-      <HomeSection className="border-t border-rule bg-ivory" id="sectors">
+      <HomeSection className="border-t border-rule bg-sand2" id="sectors">
         <div className="home-moments">
           <div className="wrap home-moments__grid">
             <HomeStagger className="home-moments__intro">
@@ -187,7 +134,7 @@ export function Home() {
       </HomeSection>
 
       {/* Projects */}
-      <HomeSection className="border-t border-rule bg-sand2" id="projects">
+      <HomeSection className="border-t border-rule bg-ivory" id="projects">
         <div className="home-ground">
           <div className="wrap home-ground__grid">
             <HomeStagger className="home-ground__intro">
@@ -241,57 +188,6 @@ export function Home() {
                   {h.projectCta}
                 </Link>
               </HomeItem>
-            </HomeStagger>
-          </div>
-        </div>
-      </HomeSection>
-
-      {/* Experts */}
-      <HomeSection className="border-t border-rule bg-ivory" id="experts">
-        <div className="home-focus">
-          <div className="wrap home-focus__grid">
-            <HomeStagger className="home-focus__intro">
-              <HomeItem index={0} as="p" className="eyebrow" tone="soft">
-                {experts.eyebrow}
-              </HomeItem>
-              <HomeItem index={1} as="h2" className="home-focus__title">
-                {experts.directTitle}
-              </HomeItem>
-              <HomeItem index={2} as="p" className="home-focus__body">
-                {experts.directBody}
-              </HomeItem>
-              <HomeItem
-                index={3}
-                as="span"
-                tone="rule"
-                className="home-focus__rule"
-                aria-hidden
-              />
-              <HomeItem index={4}>
-                <Link to={routes.experts} className="home-focus__cta">
-                  {h.expertsCta}
-                </Link>
-              </HomeItem>
-            </HomeStagger>
-
-            <HomeStagger as="ol" className="home-focus__list">
-              {experts.points.map((point, i) => (
-                <HomeItem
-                  key={point.label}
-                  index={i}
-                  stagger={0.09}
-                  as="li"
-                  className="home-focus__item"
-                >
-                  <span className="home-focus__num">
-                    {String(i + 1).padStart(2, '0')}
-                  </span>
-                  <div className="home-focus__copy">
-                    <h3 className="home-focus__item-title">{point.label}</h3>
-                    <p className="home-focus__item-body">{point.value}</p>
-                  </div>
-                </HomeItem>
-              ))}
             </HomeStagger>
           </div>
         </div>
