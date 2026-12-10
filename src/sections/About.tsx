@@ -50,7 +50,7 @@ export function About() {
         <HomeReveal className="ab-hero__media" delay={0.22} tone="media">
           <img
             className="ab-hero__bg"
-            src="/media/about-landscape.jpg?v=4"
+            src="/media/about-landscape.jpg?v=africa2"
             alt=""
             aria-hidden="true"
           />

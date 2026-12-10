@@ -72,15 +72,17 @@ export function Experts() {
           >
             {e.subtitle}
           </HomeItem>
-          <HomeItem
-            index={5}
-            as="p"
-            className="xp-hero__meta"
-            tone="soft"
-            baseDelay={0.42}
-          >
-            {e.heroMeta}
-          </HomeItem>
+          {e.heroMeta ? (
+            <HomeItem
+              index={5}
+              as="p"
+              className="xp-hero__meta"
+              tone="soft"
+              baseDelay={0.42}
+            >
+              {e.heroMeta}
+            </HomeItem>
+          ) : null}
           <HomeItem index={6} className="xp-hero__actions" baseDelay={0.52}>
             <a className="btn-ryse solid xp-hero__btn" href="#application">
               {e.heroCta}
@@ -91,7 +93,7 @@ export function Experts() {
         <HomeReveal className="xp-hero__media" delay={0.16} tone="media">
           <img
             className="xp-hero__img"
-            src="/media/experts-hero.jpg?v=lagos1"
+            src="/media/experts-hero.jpg?v=africa2"
             alt=""
             aria-hidden="true"
             decoding="async"

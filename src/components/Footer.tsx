@@ -23,10 +23,11 @@ export function Footer() {
 
   return (
     <footer className="site-footer border-t border-fline bg-forest text-onf">
+      <div className="site-footer__motif" aria-hidden="true" />
       <div className="wrap py-12 md:py-16">
         <div className="grid gap-10 sm:grid-cols-2 lg:grid-cols-[1.35fr_1fr_1fr_1fr] lg:gap-10">
           <div className="max-w-sm sm:col-span-2 lg:col-span-1">
-            <Logo />
+            <Logo tone="on-dark" />
             <p className="mt-5 text-[14.5px] leading-relaxed text-onf2 sm:mt-6">
               {f.blurb}
             </p>
@@ -80,7 +81,7 @@ export function Footer() {
                 <dd className="mt-1.5">
                   <a
                     href="mailto:contact@ryseglobalinc.com"
-                    className="break-all text-[14.5px] text-[#F1E9DC] no-underline transition-colors hover:text-bronzeh"
+                    className="break-all text-[14.5px] text-onf no-underline transition-colors hover:text-bronzeh"
                   >
                     contact@ryseglobalinc.com
                   </a>
@@ -90,7 +91,7 @@ export function Footer() {
                 <dt className="font-label text-[10.5px] font-semibold tracking-[1.6px] text-onf2/80 uppercase">
                   {f.offices}
                 </dt>
-                <dd className="mt-1.5 text-[14.5px] text-[#F1E9DC]">
+                <dd className="mt-1.5 text-[14.5px] text-onf">
                   {f.officeLines.join(' | ')}
                 </dd>
               </div>

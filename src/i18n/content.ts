@@ -465,7 +465,7 @@ export const content: Record<Lang, Content> = {
       ],
     },
     hero: {
-      eyebrow: 'Political advisory · International cooperation',
+      eyebrow: 'Political advisory & international cooperation',
       title: 'Strategic Vision. Meaningful Connections. Lasting Impact.',
       titleLines: [
         'Strategic Vision.',
@@ -477,7 +477,7 @@ export const content: Record<Lang, Content> = {
       secondary: 'Our approach',
       homePrimary: 'Book a call',
       homeSecondary: 'Our approach',
-      places: 'West Africa · Conakry · Lomé',
+      places: '',
       scroll: 'Scroll to explore',
     },
     about: {
@@ -737,7 +737,7 @@ export const content: Record<Lang, Content> = {
       titleLines: ['Governance', 'shaped by the field.'],
       subtitle:
         'The RYSE board brings experience gained at the heart of government, Parliament, industry and international institutions.',
-      heroMeta: 'West Africa · Conakry · Lomé',
+      heroMeta: '',
       heroCta: 'Meet the board',
       membersLabel: 'The board',
       members: [
@@ -763,7 +763,7 @@ export const content: Record<Lang, Content> = {
         'RYSE draws on a network of recognised consultants and specialists across West Africa.',
       heroCta: 'Share your profile',
       heroMeta:
-        'Political · Mining · Energy · Security · Technology · Finance',
+        'Political, Mining, Energy, Security, Technology, Finance',
       directLabel: 'The network',
       directTitle: 'The right expertise on every mandate.',
       directBody:
@@ -1063,7 +1063,7 @@ export const content: Record<Lang, Content> = {
       ],
     },
     hero: {
-      eyebrow: 'Conseil politique · Coopération internationale',
+      eyebrow: 'Conseil politique & coopération internationale',
       title: 'Vision stratégique. Liens durables. Impact réel.',
       titleLines: [
         'Vision stratégique.',
@@ -1075,7 +1075,7 @@ export const content: Record<Lang, Content> = {
       secondary: 'Notre approche',
       homePrimary: 'Réserver un appel',
       homeSecondary: 'Notre approche',
-      places: 'Afrique de l’Ouest · Conakry · Lomé',
+      places: '',
       scroll: 'Défiler pour explorer',
     },
     about: {
@@ -1336,7 +1336,7 @@ export const content: Record<Lang, Content> = {
       titleLines: ['Une gouvernance', 'forgée sur le terrain.'],
       subtitle:
         'Le conseil de RYSE réunit une expérience acquise au cœur de l’État, du Parlement, de l’industrie et des institutions internationales.',
-      heroMeta: 'Afrique de l’Ouest · Conakry · Lomé',
+      heroMeta: '',
       heroCta: 'Rencontrer le conseil',
       membersLabel: 'Le conseil',
       members: [
@@ -1362,7 +1362,7 @@ export const content: Record<Lang, Content> = {
         'RYSE s’appuie sur un réseau de consultants et de spécialistes reconnus en Afrique de l’Ouest.',
       heroCta: 'Partagez votre profil',
       heroMeta:
-        'Politique · Mines · Énergie · Sécurité · Technologie · Finance',
+        'Politique, Mines, Énergie, Sécurité, Technologie, Finance',
       directLabel: 'Le réseau',
       directTitle: 'La bonne expertise sur chaque mandat.',
       directBody:

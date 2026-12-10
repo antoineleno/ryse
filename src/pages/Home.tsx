@@ -52,7 +52,7 @@ export function Home() {
 
             <div className="approach-listen__media">
               <HomeImage
-                src="/media/home-about.jpg"
+                src="/media/home-about.jpg?v=africa2"
                 className="approach-listen__img-wrap"
               />
             </div>
@@ -158,7 +158,7 @@ export function Home() {
 
             <div className="home-ground__media">
               <HomeImage
-                src="/media/home-featured.jpg"
+                src="/media/home-featured.jpg?v=africa2"
                 className="home-ground__img-wrap"
               />
             </div>

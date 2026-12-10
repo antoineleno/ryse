@@ -29,3 +29,6 @@ dist-ssr
 .ref-*
 tmp-*
 public/
+
+# Brand reference assets (local only)
+brand/

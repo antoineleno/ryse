@@ -16,8 +16,8 @@ export function HomeHero() {
       <HomeReveal className="home-hero__media" delay={0.04} tone="media">
         <img
           className="home-hero__img"
-          src="/media/home-landscape.jpg?v=tima1"
-          alt="Professionals collaborating around a conference table"
+          src="/media/home-landscape.jpg?v=africa2"
+          alt=""
           decoding="async"
           fetchPriority="high"
         />
@@ -74,17 +74,6 @@ export function HomeHero() {
             </Link>
         </HomeItem>
       </HomeStagger>
-
-      <HomeItem
-        index={6}
-        as="p"
-        className="home-hero__places"
-        tone="soft"
-        baseDelay={0.5}
-        eager
-      >
-        {h.places}
-      </HomeItem>
     </section>
   )
 }
