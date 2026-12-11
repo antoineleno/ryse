@@ -129,12 +129,20 @@
     align-items: center;
     gap: 10px;
     font-family: var(--font-label);
-    font-size: 11px;
-    font-weight: 600;
-    line-height: 1.3;
-    letter-spacing: 2.6px;
+    font-size: 12px;
+    font-weight: 700;
+    line-height: 1.35;
+    letter-spacing: 1.55px;
     text-transform: uppercase;
-    color: var(--color-bronze);
+    color: var(--color-ink2);
+  }
+
+  .eyebrow::before {
+    content: '';
+    width: 14px;
+    height: 1.5px;
+    flex: none;
+    background: var(--color-bronzel);
   }
 
   .lead {
@@ -262,7 +270,7 @@
   }
 
   .pghead .eyebrow {
-    color: var(--color-bronze);
+    color: var(--color-ink2);
   }
 
   .pghead h1 {
@@ -1011,14 +1019,23 @@
     min-width: 0;
     max-width: 100%;
     font-family: var(--font-label);
-    font-size: clamp(10px, 2.6vw, 11px);
-    font-weight: 600;
-    letter-spacing: 1.8px;
+    font-size: clamp(11px, 2.7vw, 12.5px);
+    font-weight: 700;
+    letter-spacing: 1.35px;
     text-transform: uppercase;
     line-height: 1.45;
-    color: var(--color-bronze);
+    color: var(--color-ink2);
     white-space: normal;
     overflow-wrap: break-word;
+  }
+
+  .home-hero__eyebrow::before {
+    content: '';
+    width: 14px;
+    height: 1.5px;
+    flex: none;
+    margin-top: 0.55em;
+    background: var(--color-bronzel);
   }
 
   .home-hero__title {
@@ -1276,12 +1293,14 @@
 
     .home-hero__eyebrow {
       align-items: center;
-      font-size: 11px;
+      font-size: 12px;
+      font-weight: 700;
       /* Slightly tighter tracking so FR stays one line in the L-rail */
-      letter-spacing: 1.45px;
+      letter-spacing: 1.2px;
       gap: 12px;
       white-space: nowrap;
       overflow-wrap: normal;
+      color: var(--color-ink2);
     }
 
     .home-hero__title {
@@ -3959,7 +3978,7 @@
 @media(max-width:520px){.values{grid-template-columns:1fr}}
 .band{background:var(--sand2);color:var(--ink);padding-block:56px;margin-top:56px;border-block:1px solid var(--rule)}
 @media(min-width:768px){.band{padding-block:80px;margin-top:96px}}
-.band .eyebrow{color:var(--bronze)}
+.band .eyebrow{color:var(--ink2)}
 .band h2{color:var(--ink)}
 .band p{color:var(--ink2)}
 .band .line{color:var(--ink2);margin-top:26px}
@@ -3967,7 +3986,7 @@
 /* expertise */
 .feature{background:var(--ivory);color:var(--ink);display:grid;grid-template-columns:1.25fr 1fr;gap:0;border:1px solid var(--rule)}
 .feature>div{padding:48px 44px;min-width:0;overflow-wrap:break-word}
-.feature .eyebrow{color:var(--bronze)}
+.feature .eyebrow{color:var(--ink2)}
 .feature h2{color:var(--ink);font-size:clamp(34px,4.4vw,52px);margin-bottom:18px}
 .feature p{color:var(--ink2)}
 .feature p+p{margin-top:14px}
@@ -3997,7 +4016,7 @@
 .enablers>div{padding:26px 28px}
 .enablers>div+div{border-left:1px solid var(--rule)}
 .enablers .lab b{display:block;font-family:var(--display);font-size:26px;font-weight:700;line-height:1.1;margin-top:8px;color:var(--ink)}
-.enablers .lab .eyebrow{color:var(--bronze)}
+.enablers .lab .eyebrow{color:var(--ink2)}
 .enablers h4{font-family:var(--display);font-size:24px;font-weight:700;color:var(--bronze);margin-bottom:6px}
 .enablers p{font-size:14.5px;color:var(--ink2)}
 @media(max-width:900px){.sectors{grid-template-columns:1fr}.sector,.sector+.sector{padding:24px 0;border-left:0;border-bottom:1px solid var(--rule)}.enablers{grid-template-columns:1fr}.enablers>div+div{border-left:0;border-top:1px solid var(--rule)}}
@@ -4066,7 +4085,7 @@
 /* forms — light professional surface */
 .fsec{background:var(--ivory);color:var(--ink);padding-block:56px}
 @media(min-width:768px){.fsec{padding-block:80px}}
-.fsec .eyebrow{color:var(--bronze)}
+.fsec .eyebrow{color:var(--ink2)}
 .fsec h1{font-size:clamp(30px,7vw,58px);line-height:1.06;margin-top:16px;max-width:20ch;color:var(--ink)}
 .fsec .lede{margin:18px 0 34px;max-width:60ch;color:var(--ink2);font-size:17px}
 .cinfo{display:flex;flex-wrap:wrap;gap:14px 44px;margin:-8px 0 36px;padding-bottom:8px;border-bottom:1px solid var(--rule)}
@@ -4344,12 +4363,20 @@ input:focus,select:focus,textarea:focus{outline:2px solid #A9824F;outline-offset
   gap: 10px;
   margin: 0 0 14px;
   font-family: var(--font-label);
-  font-size: 11px;
-  font-weight: 600;
-  line-height: 1.3;
-  letter-spacing: 2.8px;
+  font-size: 12px;
+  font-weight: 700;
+  line-height: 1.35;
+  letter-spacing: 1.55px;
   text-transform: uppercase;
-  color: var(--color-bronzeh);
+  color: var(--color-ink2);
+}
+
+.sd-hero__eyebrow::before {
+  content: '';
+  width: 14px;
+  height: 1.5px;
+  flex: none;
+  background: var(--color-bronzel);
 }
 
 @media (min-width: 640px) {
@@ -5271,16 +5298,27 @@ input:focus,select:focus,textarea:focus{outline:2px solid #A9824F;outline-offset
   gap: 10px;
   margin: 0;
   font-family: var(--font-label);
-  font-size: 11px;
-  font-weight: 600;
-  letter-spacing: 2.4px;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1.55px;
   text-transform: uppercase;
-  color: var(--color-bronze);
+  color: var(--color-ink2);
 }
 
+.ex-eyebrow::before {
+  content: '';
+  width: 14px;
+  height: 1.5px;
+  flex: none;
+  background: var(--color-bronzel);
+}
 
 .ex-eyebrow--on-forest {
   color: var(--color-bronzeh);
+}
+
+.ex-eyebrow--on-forest::before {
+  background: var(--color-bronzeh);
 }
 
 .ex-rule {
@@ -5868,11 +5906,19 @@ input:focus,select:focus,textarea:focus{outline:2px solid #A9824F;outline-offset
   gap: 10px;
   margin: 0;
   font-family: var(--font-label);
-  font-size: 11px;
-  font-weight: 600;
-  letter-spacing: 2.4px;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1.55px;
   text-transform: uppercase;
-  color: var(--color-bronze);
+  color: var(--color-ink2);
+}
+
+.ab-eyebrow::before {
+  content: '';
+  width: 14px;
+  height: 1.5px;
+  flex: none;
+  background: var(--color-bronzel);
 }
 
 
@@ -6660,18 +6706,18 @@ input:focus,select:focus,textarea:focus{outline:2px solid #A9824F;outline-offset
   gap: 12px;
   margin: 0;
   font-family: var(--font-label);
-  font-size: 11px;
-  font-weight: 600;
-  letter-spacing: 2.8px;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1.55px;
   text-transform: uppercase;
-  color: var(--color-bronze);
+  color: var(--color-ink2);
 }
 
 .bd-hero__eyebrow::before {
   content: '';
-  width: 18px;
-  height: 1px;
-  background: currentColor;
+  width: 14px;
+  height: 1.5px;
+  background: var(--color-bronzel);
   flex: none;
 }
 

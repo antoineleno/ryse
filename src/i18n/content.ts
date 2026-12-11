@@ -690,7 +690,7 @@ export const content: Record<Lang, Content> = {
           'Rensource brings its experience as an operator. RYSE brings local grounding, the structuring of the partnership and the governance of the project company.',
           'Together, we aim to bring reliable, sustainable power closer to the region’s businesses and communities.',
         ],
-        heroImage: '/media/projects-hero.jpg',
+        heroImage: '/media/projects-hero.jpg?v=lines1',
         images: [
           '/media/projects-gallery-1.jpg',
           '/media/projects-gallery-2.jpg',
@@ -1289,7 +1289,7 @@ export const content: Record<Lang, Content> = {
           'Rensource apporte son expérience d’opérateur. RYSE apporte l’ancrage local, la structuration du partenariat et la gouvernance de la société de projet.',
           'Ensemble, nous visons à rapprocher une énergie fiable et durable des entreprises et communautés de la région.',
         ],
-        heroImage: '/media/projects-hero.jpg',
+        heroImage: '/media/projects-hero.jpg?v=lines1',
         images: [
           '/media/projects-gallery-1.jpg',
           '/media/projects-gallery-2.jpg',
