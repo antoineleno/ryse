@@ -87,7 +87,7 @@ export function SectorsPage() {
         <HomeReveal className="sd-hero__media" delay={0.18} tone="soft">
           <img
             className="sd-hero__bg"
-            src="/media/sector-demo-hero.jpg"
+            src="/media/sector-demo-hero.jpg?v=af1"
             alt=""
             aria-hidden="true"
           />

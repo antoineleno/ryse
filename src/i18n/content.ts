@@ -394,7 +394,7 @@ export const content: Record<Lang, Content> = {
         {
           title: 'Energy & climate',
           body: 'Energy access, the transition and climate resilience.',
-          image: '/media/home-sector-energy.jpg',
+          image: '/media/home-sector-energy.jpg?v=af1',
         },
         {
           title: 'Security & defence',
@@ -429,7 +429,7 @@ export const content: Record<Lang, Content> = {
         {
           num: '02',
           title: 'Energy partnerships',
-          image: '/media/home-moment-2.jpg',
+          image: '/media/home-moment-2.jpg?v=af1',
         },
         {
           num: '03',
@@ -459,7 +459,7 @@ export const content: Record<Lang, Content> = {
         },
         {
           title: 'Partnerships that build',
-          image: '/media/home-insight-3.jpg',
+          image: '/media/home-insight-3.jpg?v=af1',
           href: '/projects',
         },
       ],
@@ -653,7 +653,7 @@ export const content: Record<Lang, Content> = {
           title: 'Energy & climate',
           prompt: 'Your first step in energy & climate',
           body: 'Access to energy shapes everything else: industry, jobs and public services. We support the projects and public private partnerships that extend sustainable energy, and help clients mobilise climate finance in support of resilience.',
-          image: '/media/sector-energy.jpg',
+          image: '/media/sector-energy.jpg?v=af1',
         },
         {
           title: 'Security & defence',
@@ -690,11 +690,11 @@ export const content: Record<Lang, Content> = {
           'Rensource brings its experience as an operator. RYSE brings local grounding, the structuring of the partnership and the governance of the project company.',
           'Together, we aim to bring reliable, sustainable power closer to the region’s businesses and communities.',
         ],
-        heroImage: '/media/projects-hero.jpg?v=lines1',
+        heroImage: '/media/projects-hero.jpg?v=af1',
         images: [
-          '/media/projects-gallery-1.jpg',
+          '/media/projects-gallery-1.jpg?v=af1',
           '/media/projects-gallery-2.jpg',
-          '/media/projects-gallery-3.jpg',
+          '/media/projects-gallery-3.jpg?v=af1',
         ],
         meta: [
           { label: 'Partner', value: 'Rensource Distributed Energy' },
@@ -992,7 +992,7 @@ export const content: Record<Lang, Content> = {
         {
           title: 'Énergie & climat',
           body: 'Accès à l’énergie, transition et résilience climatique.',
-          image: '/media/home-sector-energy.jpg',
+          image: '/media/home-sector-energy.jpg?v=af1',
         },
         {
           title: 'Sécurité & défense',
@@ -1027,7 +1027,7 @@ export const content: Record<Lang, Content> = {
         {
           num: '02',
           title: 'Partenariats énergétiques',
-          image: '/media/home-moment-2.jpg',
+          image: '/media/home-moment-2.jpg?v=af1',
         },
         {
           num: '03',
@@ -1057,7 +1057,7 @@ export const content: Record<Lang, Content> = {
         },
         {
           title: 'Des partenariats qui construisent',
-          image: '/media/home-insight-3.jpg',
+          image: '/media/home-insight-3.jpg?v=af1',
           href: '/projects',
         },
       ],
@@ -1252,7 +1252,7 @@ export const content: Record<Lang, Content> = {
           title: 'Énergie & climat',
           prompt: 'Votre premier pas dans l’énergie & le climat',
           body: 'L’accès à l’énergie conditionne tout le reste : industrie, emplois et services publics. Nous soutenons les projets et partenariats public privé qui étendent l’énergie durable, et aidons nos clients à mobiliser la finance climat au service de la résilience.',
-          image: '/media/sector-energy.jpg',
+          image: '/media/sector-energy.jpg?v=af1',
         },
         {
           title: 'Sécurité & défense',
@@ -1289,11 +1289,11 @@ export const content: Record<Lang, Content> = {
           'Rensource apporte son expérience d’opérateur. RYSE apporte l’ancrage local, la structuration du partenariat et la gouvernance de la société de projet.',
           'Ensemble, nous visons à rapprocher une énergie fiable et durable des entreprises et communautés de la région.',
         ],
-        heroImage: '/media/projects-hero.jpg?v=lines1',
+        heroImage: '/media/projects-hero.jpg?v=af1',
         images: [
-          '/media/projects-gallery-1.jpg',
+          '/media/projects-gallery-1.jpg?v=af1',
           '/media/projects-gallery-2.jpg',
-          '/media/projects-gallery-3.jpg',
+          '/media/projects-gallery-3.jpg?v=af1',
         ],
         meta: [
           { label: 'Partenaire', value: 'Rensource Distributed Energy' },

@@ -13,7 +13,8 @@
   --color-forest2: #1f3029;
   --color-fline: #33463d;
   --color-onf: #f2f5f3;
-  --color-onf2: #aeb6aa;
+  /* Logo on-forest secondary (charte) — text on dark only, not page fill */
+  --color-onf2: #d8cbb9;
   --color-bronze: #86652f;
   --color-bronzel: #a9824f;
   --color-bronzeh: #c29a62;
@@ -510,7 +511,7 @@
   }
 
   .site-logo[data-tone='on-dark'] .site-logo__name {
-    color: var(--color-onf);
+    color: var(--color-onf2);
   }
 
   @media (min-width: 400px) {
@@ -3945,7 +3946,7 @@
   --forest2: #1f3029;
   --fline: #33463d;
   --onf: #f2f5f3;
-  --onf2: #aeb6aa;
+  --onf2: #d8cbb9;
   --bronze: #86652f;
   --bronzel: #a9824f;
   --bronzeh: #c29a62;
