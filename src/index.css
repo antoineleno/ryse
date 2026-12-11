@@ -1,27 +1,27 @@
 @import 'tailwindcss';
 
-/* RYSE charte — forest + or ; surfaces papier froid (pas de beige) */
+/* RYSE charte — forest + or ; surfaces papier froid uniquement (aucun beige) */
 @theme {
-  --color-ivory: #f5f6f4;
-  --color-sand: #dde3df;
-  --color-sand2: #e8ece9;
+  --color-ivory: #f2f5f3;
+  --color-sand: #d2dbd6;
+  --color-sand2: #e2e9e5;
   --color-ink: #17251f;
   --color-ink2: #3f4a44;
   --color-mute: #6c736c;
-  --color-rule: #c9d0cb;
+  --color-rule: #c2cbc6;
   --color-forest: #17251f;
   --color-forest2: #1f3029;
   --color-fline: #33463d;
-  --color-onf: #f5f6f4;
+  --color-onf: #f2f5f3;
   --color-onf2: #aeb6aa;
   --color-bronze: #86652f;
   --color-bronzel: #a9824f;
   --color-bronzeh: #c29a62;
   --color-motif: #221706;
-  /* aliases used by existing components */
-  --color-cream: #f5f6f4;
-  --color-cream-soft: #fafbfa;
-  --color-cream-deep: #e8ece9;
+  /* legacy aliases → same cold paper (no warm cream) */
+  --color-cream: #f2f5f3;
+  --color-cream-soft: #f7f9f8;
+  --color-cream-deep: #e2e9e5;
   --color-ink-muted: #3f4a44;
   --color-gold: #a9824f;
   --color-gold-deep: #86652f;
@@ -3932,19 +3932,19 @@
 
 /* === official layout blocks === */
 
-/* Official short CSS vars — forest + or, papier froid */
+/* Official short CSS vars — forest + or, papier froid (pas de beige) */
 :root {
-  --ivory: #f5f6f4;
-  --sand: #dde3df;
-  --sand2: #e8ece9;
+  --ivory: #f2f5f3;
+  --sand: #d2dbd6;
+  --sand2: #e2e9e5;
   --ink: #17251f;
   --ink2: #3f4a44;
   --mute: #6c736c;
-  --rule: #c9d0cb;
+  --rule: #c2cbc6;
   --forest: #17251f;
   --forest2: #1f3029;
   --fline: #33463d;
-  --onf: #f5f6f4;
+  --onf: #f2f5f3;
   --onf2: #aeb6aa;
   --bronze: #86652f;
   --bronzel: #a9824f;
@@ -4181,7 +4181,7 @@ input:focus,select:focus,textarea:focus{outline:2px solid #A9824F;outline-offset
   height: 380px;
   min-height: 280px;
   z-index: 1;
-  background: #e8ece9;
+  background: var(--color-sand2);
 }
 
 @media (min-width: 768px) {
@@ -4215,7 +4215,7 @@ input:focus,select:focus,textarea:focus{outline:2px solid #A9824F;outline-offset
   margin: 2px;
   border-radius: 50%;
   background: #a9824f;
-  border: 2px solid #f5f6f4;
+  border: 2px solid var(--color-ivory);
   box-shadow: 0 0 0 2px rgba(169, 130, 79, 0.35);
 }
 
