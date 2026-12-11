@@ -15,7 +15,7 @@ export function Board() {
         <HomeReveal className="bd-hero__media" delay={0.06} tone="media">
           <img
             className="bd-hero__img"
-            src="/media/board-hero.jpg?v=africa2"
+            src="/media/board-hero.jpg?v=africa3"
             alt=""
             aria-hidden="true"
             decoding="async"

@@ -50,7 +50,7 @@ export function About() {
         <HomeReveal className="ab-hero__media" delay={0.22} tone="media">
           <img
             className="ab-hero__bg"
-            src="/media/about-landscape.jpg?v=africa2"
+            src="/media/about-landscape.jpg?v=africa3"
             alt=""
             aria-hidden="true"
           />
@@ -109,7 +109,7 @@ export function About() {
             </HomeItem>
           </HomeStagger>
           <HomeReveal className="ab-story__media" delay={0.16} tone="media">
-            <img src="/media/about-texture.jpg?v=4" alt="" />
+            <img src="/media/about-texture.jpg?v=human1" alt="" />
           </HomeReveal>
         </div>
       </section>

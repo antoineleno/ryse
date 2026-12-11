@@ -55,7 +55,7 @@ export function Contact() {
         <HomeReveal className="ct-hero__media" delay={0.22} tone="media">
           <img
             className="ct-hero__bg"
-            src="/media/contact-bg.jpg?v=africa2"
+            src="/media/contact-bg.jpg?v=africa3"
             alt=""
             aria-hidden="true"
           />
