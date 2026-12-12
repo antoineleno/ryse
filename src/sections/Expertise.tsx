@@ -27,7 +27,7 @@ export function Expertise() {
         eyebrow={e.eyebrow}
         titleLines={e.titleLines}
         body={e.subtitle}
-        image="/media/expertise-hero.jpg?v=africa3"
+        image="/media/expertise-hero.jpg?v=lomeport1"
       />
 
       {/* Leading practice + audiences — one continuous session */}

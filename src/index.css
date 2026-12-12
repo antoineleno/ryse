@@ -931,7 +931,7 @@
     width: 100%;
     height: 100%;
     object-fit: cover;
-    object-position: center;
+    object-position: 64% 18%;
     will-change: transform;
   }
 
@@ -992,7 +992,7 @@
     width: 100%;
     height: 100%;
     object-fit: cover;
-    object-position: 40% 35%;
+    object-position: 72% 46%;
   }
 
   /* Decorative L pieces — hidden on small screens (copy is solid ivory) */
@@ -1232,7 +1232,7 @@
     }
 
     .home-hero__img {
-      object-position: 35% 30%;
+      object-position: 82% 48%;
     }
 
     .home-hero__rail {
@@ -1368,7 +1368,7 @@
     }
 
     .home-hero__img {
-      object-position: 65% 30%;
+      object-position: 84% 50%;
     }
   }
 
@@ -6677,7 +6677,7 @@ input:focus,select:focus,textarea:focus{outline:2px solid #A9824F;outline-offset
   width: 100%;
   height: 100%;
   object-fit: cover;
-  object-position: center 64%;
+  object-position: 62% 42%;
   transform: scale(1.04);
   transform-origin: 55% 60%;
 }
@@ -6795,7 +6795,7 @@ input:focus,select:focus,textarea:focus{outline:2px solid #A9824F;outline-offset
 @media (min-width: 960px) {
   .bd-hero {
     display: block;
-    --bd-chamber-w: clamp(30rem, 48vw, 38rem);
+    --bd-chamber-w: clamp(34rem, 54vw, 46rem);
     --bd-chamber-h: clamp(17.5rem, 44vh, 23.5rem);
     --bd-fillet: clamp(2.25rem, 3.2vw, 3.25rem);
   }
@@ -6811,7 +6811,7 @@ input:focus,select:focus,textarea:focus{outline:2px solid #A9824F;outline-offset
   }
 
   .bd-hero__img {
-    object-position: 58% 55%;
+    object-position: 68% 40%;
     filter: saturate(0.94) contrast(1.03);
     animation: bd-hero-drift 18s ease-in-out infinite alternate;
   }
@@ -6860,6 +6860,8 @@ input:focus,select:focus,textarea:focus{outline:2px solid #A9824F;outline-offset
   .bd-hero__line {
     font-size: clamp(2.7rem, 3.6vw, 3.95rem);
     line-height: 1.02;
+    max-width: 100%;
+    white-space: normal;
   }
 
   .bd-hero__rule {
@@ -6914,7 +6916,7 @@ input:focus,select:focus,textarea:focus{outline:2px solid #A9824F;outline-offset
 
 @media (min-width: 1280px) {
   .bd-hero {
-    --bd-chamber-w: clamp(34rem, 46vw, 42rem);
+    --bd-chamber-w: clamp(36rem, 58vw, 58rem);
     --bd-chamber-h: clamp(18.5rem, 42vh, 25rem);
     --bd-fillet: 3.25rem;
   }

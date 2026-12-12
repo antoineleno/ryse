@@ -399,7 +399,7 @@ export const content: Record<Lang, Content> = {
         {
           title: 'Security & defence',
           body: 'Institutional cooperation in support of stability.',
-          image: '/media/home-sector-security.jpg',
+          image: '/media/home-sector-security.jpg?v=sec1',
         },
         {
           title: 'Technology & finance',
@@ -659,7 +659,7 @@ export const content: Record<Lang, Content> = {
           title: 'Security & defence',
           prompt: 'Your first step in security & defence',
           body: 'There is no lasting investment without stability. We facilitate institutional cooperation between States, dialogue on security sector governance, and the protection of the critical infrastructure the region’s economies depend on.',
-          image: '/media/sector-security.jpg',
+          image: '/media/sector-security.jpg?v=sec1',
         },
       ],
       enablersLabel: 'Cross cutting enablers',
@@ -997,7 +997,7 @@ export const content: Record<Lang, Content> = {
         {
           title: 'Sécurité & défense',
           body: 'Coopération institutionnelle au service de la stabilité.',
-          image: '/media/home-sector-security.jpg',
+          image: '/media/home-sector-security.jpg?v=sec1',
         },
         {
           title: 'Technologie & finance',
@@ -1258,7 +1258,7 @@ export const content: Record<Lang, Content> = {
           title: 'Sécurité & défense',
           prompt: 'Votre premier pas dans la sécurité & la défense',
           body: 'Il n’y a pas d’investissement durable sans stabilité. Nous facilitons la coopération institutionnelle entre États, le dialogue sur la gouvernance du secteur de la sécurité, et la protection des infrastructures critiques dont dépendent les économies de la région.',
-          image: '/media/sector-security.jpg',
+          image: '/media/sector-security.jpg?v=sec1',
         },
       ],
       enablersLabel: 'Leviers transverses',

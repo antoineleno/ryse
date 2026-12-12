@@ -16,7 +16,7 @@ export function HomeHero() {
       <HomeReveal className="home-hero__media" delay={0.04} tone="media">
         <img
           className="home-hero__img"
-          src="/media/home-landscape.jpg?v=africa3"
+          src="/media/home-hero.jpg?v=2"
           alt=""
           decoding="async"
           fetchPriority="high"
