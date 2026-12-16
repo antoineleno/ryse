@@ -89,10 +89,8 @@ export type Content = {
     eyebrow: string
     title: string
     intro: string
-    storyLabel: string
     storyTitle: string
     body: string
-    body2: string
     purposeLabel: string
     purposeTitle: string
     missionLabel: string
@@ -101,17 +99,12 @@ export type Content = {
     visionLabel: string
     visionTitle: string
     visionBody: string
-    networkLabel: string
-    networkTitle: string
-    networkBody: string
-    networkCta: string
     valuesLabel: string
     valuesTitle: string
     values: { title: string; body: string }[]
     whyLabel: string
     whyTitle: string
     whyBody: string
-    whyKeywords: string[]
   }
   expertise: {
     eyebrow: string
@@ -485,11 +478,8 @@ export const content: Record<Lang, Content> = {
       title: 'A strategic partner for a changing world.',
       intro:
         'RYSE is a strategic advisory and international cooperation firm operating in Guinea and Togo, with a regional outlook across West Africa.',
-      storyLabel: 'Our Story',
       storyTitle: 'Clarity before action.',
       body: 'Africa offers significant opportunities. Realising them takes strategic clarity, trusted relationships, a real understanding of context and the ability to execute.',
-      body2:
-        'We work where political decision making, international cooperation, institutional engagement and delivery meet, helping our clients move forward with confidence.',
       purposeLabel: 'Purpose',
       purposeTitle: 'Mission and vision.',
       missionLabel: 'Mission',
@@ -500,11 +490,6 @@ export const content: Record<Lang, Content> = {
       visionTitle: "A trusted partner in Africa's transformation.",
       visionBody:
         'For those who want to contribute through strategic cooperation, responsible investment and lasting partnerships.',
-      networkLabel: 'Our Expert Network',
-      networkTitle: 'The right expertise on every mandate.',
-      networkBody:
-        'RYSE draws on a network of consultants and sector specialists. On every project, we bring in the team the question calls for: political and institutional advisers, and experts in mining, energy, security, technology and finance.',
-      networkCta: 'Join our expert network',
       valuesLabel: 'Our Values',
       valuesTitle: 'Principles that shape every mandate.',
       values: [
@@ -530,7 +515,6 @@ export const content: Record<Lang, Content> = {
         'Local understanding. International perspective. Strategic execution.',
       whyBody:
         'Entering a market or launching a cross border initiative takes more than information. It takes the ability to interpret it, to understand the people and institutions involved, and to choose the right way forward. Our aim is to make complex environments readable and opportunities actionable.',
-      whyKeywords: ['Context', 'Connections', 'Clarity', 'Coordination'],
     },
     expertise: {
       eyebrow: 'Our Expertise',
@@ -579,7 +563,7 @@ export const content: Record<Lang, Content> = {
           body: 'We help private companies and investors understand how the public sector works, find the right entry points, and engage institutions in a way that opens access without missteps.',
         },
       ],
-      practicesLabel: 'Our other practices',
+      practicesLabel: 'Our practices',
       practicesTitle: 'Strategic counsel from decision to execution.',
       practices: [
         {
@@ -1083,11 +1067,8 @@ export const content: Record<Lang, Content> = {
       title: 'Un partenaire stratégique face au changement.',
       intro:
         'RYSE est un cabinet de conseil stratégique et de coopération internationale implanté en Guinée et au Togo, avec une perspective régionale sur l’Afrique de l’Ouest.',
-      storyLabel: 'Notre histoire',
       storyTitle: 'La clarté avant l’action.',
       body: 'L’Afrique offre des opportunités considérables. Les saisir demande une vision claire, des relations de confiance, une compréhension fine du contexte et la capacité d’exécuter.',
-      body2:
-        'Nous intervenons là où se rencontrent la décision politique, la coopération internationale, le dialogue institutionnel et la mise en œuvre, pour aider nos clients à avancer avec assurance.',
       purposeLabel: 'Raison d’être',
       purposeTitle: 'Mission et vision.',
       missionLabel: 'Mission',
@@ -1099,11 +1080,6 @@ export const content: Record<Lang, Content> = {
       visionTitle: 'Un partenaire de confiance dans la transformation africaine.',
       visionBody:
         'Pour ceux qui souhaitent contribuer par la coopération stratégique, l’investissement responsable et des partenariats durables.',
-      networkLabel: 'Notre réseau d’experts',
-      networkTitle: 'La bonne expertise sur chaque mandat.',
-      networkBody:
-        'RYSE s’appuie sur un réseau de consultants et de spécialistes sectoriels. Sur chaque projet, nous constituons l’équipe que la question appelle : conseillers politiques et institutionnels, et experts en mines, énergie, sécurité, technologie et finance.',
-      networkCta: 'Rejoindre notre réseau d’experts',
       valuesLabel: 'Nos valeurs',
       valuesTitle: 'Des principes qui guident chaque mandat.',
       values: [
@@ -1129,7 +1105,6 @@ export const content: Record<Lang, Content> = {
         'Compréhension locale. Perspective internationale. Exécution stratégique.',
       whyBody:
         'Entrer sur un marché ou lancer une initiative transfrontalière demande plus que de l’information. Il faut savoir l’interpréter, comprendre les acteurs et les institutions concernés, et choisir la bonne voie. Notre objectif : rendre lisibles les environnements complexes et actionnables les opportunités.',
-      whyKeywords: ['Contexte', 'Connexions', 'Clarté', 'Coordination'],
     },
     expertise: {
       eyebrow: 'Notre expertise',
@@ -1178,7 +1153,7 @@ export const content: Record<Lang, Content> = {
           body: 'Nous aidons les entreprises et les investisseurs à comprendre le fonctionnement du secteur public, à trouver les bons points d’entrée, et à engager les institutions sans faux pas.',
         },
       ],
-      practicesLabel: 'Nos autres pratiques',
+      practicesLabel: 'Nos pratiques',
       practicesTitle: 'Conseil stratégique, de la décision à l’exécution.',
       practices: [
         {

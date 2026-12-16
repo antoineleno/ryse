@@ -8,7 +8,6 @@ export const routes = {
   where: '/about#where',
   mission: '/about#mission',
   approach: '/expertise#approach',
-  network: '/about#network',
   experts: '/experts',
   contact: '/contact',
 } as const

@@ -1,11 +1,9 @@
-import { Link } from 'react-router-dom'
 import {
   HomeItem,
   HomeReveal,
   HomeStagger,
 } from '../components/home/HomeReveal'
 import { useLanguage } from '../context/LanguageContext'
-import { routes } from '../lib/routes'
 
 export function About() {
   const { t } = useLanguage()
@@ -55,63 +53,6 @@ export function About() {
             aria-hidden="true"
           />
         </HomeReveal>
-      </section>
-
-      {/* Story */}
-      <section className="ab-story">
-        <div className="wrap ab-story__grid">
-          <HomeStagger className="ab-story__copy">
-            <HomeItem
-              index={0}
-              as="p"
-              className="ab-eyebrow"
-              tone="soft"
-              baseDelay={0.05}
-              stagger={0.09}
-            >
-              {a.storyLabel}
-            </HomeItem>
-            <HomeItem
-              index={1}
-              as="h2"
-              className="ab-story__title"
-              baseDelay={0.05}
-              stagger={0.09}
-            >
-              {a.storyTitle}
-            </HomeItem>
-            <HomeItem
-              index={2}
-              as="span"
-              className="ab-rule"
-              tone="rule"
-              baseDelay={0.22}
-            />
-            <HomeItem
-              index={3}
-              as="p"
-              className="ab-story__lead"
-              tone="soft"
-              baseDelay={0.05}
-              stagger={0.09}
-            >
-              {a.body}
-            </HomeItem>
-            <HomeItem
-              index={4}
-              as="p"
-              className="ab-story__body"
-              tone="soft"
-              baseDelay={0.05}
-              stagger={0.09}
-            >
-              {a.body2}
-            </HomeItem>
-          </HomeStagger>
-          <HomeReveal className="ab-story__media" delay={0.16} tone="media">
-            <img src="/media/about-texture.jpg?v=human1" alt="" />
-          </HomeReveal>
-        </div>
       </section>
 
       {/* Mission / Vision */}
@@ -245,64 +186,7 @@ export function About() {
             >
               {a.whyBody}
             </HomeItem>
-            <div className="ab-why__tags">
-              {a.whyKeywords.map((k, i) => (
-                <HomeItem
-                  key={k}
-                  as="span"
-                  className="ab-why__tag"
-                  index={i}
-                  tone="soft"
-                  baseDelay={0.28}
-                  stagger={0.07}
-                >
-                  {k}
-                </HomeItem>
-              ))}
-            </div>
           </HomeStagger>
-        </div>
-      </section>
-
-      {/* Expert network */}
-      <section className="ab-network" id="network">
-        <div className="wrap ab-network__grid">
-          <HomeStagger className="ab-network__intro">
-            <HomeItem
-              index={0}
-              as="p"
-              className="ab-eyebrow"
-              tone="soft"
-              baseDelay={0.05}
-              stagger={0.09}
-            >
-              {a.networkLabel}
-            </HomeItem>
-            <HomeItem
-              index={1}
-              as="h2"
-              className="ab-network__title"
-              baseDelay={0.05}
-              stagger={0.09}
-            >
-              {a.networkTitle}
-            </HomeItem>
-            <HomeItem
-              index={2}
-              as="span"
-              className="ab-rule"
-              tone="rule"
-              baseDelay={0.22}
-            />
-            <HomeItem index={3} baseDelay={0.32}>
-              <Link to={routes.experts} className="ab-network__cta">
-                {a.networkCta}
-              </Link>
-            </HomeItem>
-          </HomeStagger>
-          <HomeReveal className="ab-network__copy" delay={0.18} tone="soft">
-            <p className="ab-network__body">{a.networkBody}</p>
-          </HomeReveal>
         </div>
       </section>
 
