@@ -149,7 +149,7 @@ export function Projects() {
       </section>
 
       {/* Featured mandate — same split, multi-image gallery */}
-      <section className="pj-feature" aria-label={f.title}>
+      <section className="pj-feature" id="project-energy" aria-label={f.title}>
         <div className="wrap pj-feature__grid">
           <HomeReveal className="pj-feature__media" delay={0.1} tone="media">
             <FeatureGallery images={f.images} />
@@ -212,6 +212,21 @@ export function Projects() {
               </Link>
             </HomeItem>
           </HomeStagger>
+        </div>
+      </section>
+
+      <section className="pj-list" aria-label={p.eyebrow}>
+        <div className="wrap pj-list__grid">
+          {p.list.map((item, i) => (
+            <HomeReveal key={item.title} className="pj-list__card" delay={0.06 + i * 0.06}>
+              <div className="pj-list__media">
+                <img src={item.image} alt="" />
+              </div>
+              <p className="pj-list__tag">{item.tag}</p>
+              <h2 className="pj-list__title">{item.title}</h2>
+              <p className="pj-list__body">{item.body}</p>
+            </HomeReveal>
+          ))}
         </div>
       </section>
     </div>

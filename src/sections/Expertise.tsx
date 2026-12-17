@@ -30,6 +30,70 @@ export function Expertise() {
         image="/media/expertise-hero.jpg?v=lomeport1"
       />
 
+      {/* Approach — first after the hero */}
+      <section className="ab-approach" id="approach">
+        <div className="wrap">
+          <div className="ab-approach__intro">
+            <HomeStagger className="ab-approach__intro-main">
+              <HomeItem
+                index={0}
+                as="p"
+                className="ex-eyebrow"
+                tone="soft"
+                baseDelay={0.05}
+                stagger={0.09}
+              >
+                {e.approachLabel}
+              </HomeItem>
+              <HomeItem
+                index={1}
+                as="h2"
+                className="ab-approach__title"
+                baseDelay={0.05}
+                stagger={0.09}
+              >
+                {e.approachTitle}
+              </HomeItem>
+              <HomeItem
+                index={2}
+                as="span"
+                className="ex-rule"
+                tone="rule"
+                baseDelay={0.22}
+              />
+            </HomeStagger>
+            <HomeReveal
+              className="ab-approach__intro-aside"
+              delay={0.16}
+              tone="soft"
+            >
+              <p className="ab-approach__lead">{e.approachLead}</p>
+            </HomeReveal>
+          </div>
+
+          <ol className="ab-approach__list">
+            {e.approachSteps.map((step, i) => (
+              <HomeItem
+                key={step.num}
+                as="li"
+                className={`ab-approach__box${i === 0 ? ' is-first' : ''}${i === e.approachSteps.length - 1 ? ' is-last' : ''}`}
+                index={i}
+                baseDelay={0.06}
+                stagger={0.08}
+              >
+                <span className="ab-approach__mark" aria-hidden="true">
+                  <span className="ab-approach__num">{step.num}</span>
+                </span>
+                <div className="ab-approach__step">
+                  <h3 className="ab-approach__name">{step.title}</h3>
+                  <p className="ab-approach__body">{step.body}</p>
+                </div>
+              </HomeItem>
+            ))}
+          </ol>
+        </div>
+      </section>
+
       {/* Leading practice + audiences — one continuous session */}
       <section className="ex-session" id="leading">
         <div className="wrap ex-lead__grid">
@@ -248,68 +312,6 @@ export function Expertise() {
               )
             })}
           </div>
-        </div>
-      </section>
-
-      {/* Approach */}
-      <section className="ab-approach" id="approach">
-        <div className="wrap">
-          <div className="ab-approach__intro">
-            <HomeStagger className="ab-approach__intro-main">
-              <HomeItem
-                index={0}
-                as="p"
-                className="ex-eyebrow"
-                tone="soft"
-                baseDelay={0.05}
-                stagger={0.09}
-              >
-                {e.approachLabel}
-              </HomeItem>
-              <HomeItem
-                index={1}
-                as="h2"
-                className="ab-approach__title"
-                baseDelay={0.05}
-                stagger={0.09}
-              >
-                {e.approachTitle}
-              </HomeItem>
-              <HomeItem
-                index={2}
-                as="span"
-                className="ex-rule"
-                tone="rule"
-                baseDelay={0.22}
-              />
-            </HomeStagger>
-            <HomeReveal
-              className="ab-approach__intro-aside"
-              delay={0.16}
-              tone="soft"
-            >
-              <p className="ab-approach__lead">{e.approachLead}</p>
-            </HomeReveal>
-          </div>
-
-          <ol className="ab-approach__list">
-            {e.approachSteps.map((step, i) => (
-              <HomeItem
-                key={step.num}
-                as="li"
-                className={`ab-approach__box${i === 0 ? ' is-first' : ''}`}
-                index={i}
-                baseDelay={0.06}
-                stagger={0.08}
-              >
-                <span className="ab-approach__num" aria-hidden="true">
-                  {step.num}
-                </span>
-                <h3 className="ab-approach__name">{step.title}</h3>
-                <p className="ab-approach__body">{step.body}</p>
-              </HomeItem>
-            ))}
-          </ol>
         </div>
       </section>
 

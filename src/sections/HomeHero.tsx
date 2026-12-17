@@ -1,9 +1,4 @@
 import { Link } from 'react-router-dom'
-import {
-  HomeItem,
-  HomeReveal,
-  HomeStagger,
-} from '../components/home/HomeReveal'
 import { useLanguage } from '../context/LanguageContext'
 import { routes } from '../lib/routes'
 
@@ -12,68 +7,39 @@ export function HomeHero() {
   const h = t.hero
 
   return (
-    <section className="home-hero" aria-label="RYSE">
-      <HomeReveal className="home-hero__media" delay={0.04} tone="media">
+    <section className="cut" aria-label="RYSE">
+      <p className="cut__kicker">{h.eyebrow}</p>
+
+      <h1 className="cut__title">
+        {h.titleLines.map((line, i) => (
+          <span
+            key={line}
+            className={`cut__line${i === 1 ? ' is-accent' : ''}`}
+          >
+            {line}
+          </span>
+        ))}
+      </h1>
+
+      <span className="cut__plate">
         <img
-          className="home-hero__img"
-          src="/media/home-hero.jpg?v=2"
+          src="/media/ryse-hero-cut.jpg"
           alt=""
           decoding="async"
           fetchPriority="high"
         />
-      </HomeReveal>
+      </span>
 
-      <div className="home-hero__rail" aria-hidden="true" />
-      <div className="home-hero__plinth" aria-hidden="true" />
-      <div className="home-hero__spine" aria-hidden="true" />
+      <p className="cut__body">{h.body}</p>
 
-      <HomeStagger className="home-hero__copy">
-        <HomeItem
-          index={0}
-          as="p"
-          className="home-hero__eyebrow"
-          tone="soft"
-          baseDelay={0.05}
-          stagger={0.07}
-          eager
-        >
-          {h.eyebrow}
-        </HomeItem>
-        <h1 className="home-hero__title">
-          {h.titleLines.map((line, i) => (
-            <HomeItem
-              key={line}
-              index={i + 1}
-              as="span"
-              className={`home-hero__line${i === 1 ? ' is-accent' : ''}`}
-              baseDelay={0.08}
-              stagger={0.08}
-              eager
-            >
-              {line}
-            </HomeItem>
-          ))}
-        </h1>
-        <HomeItem
-          index={4}
-          as="p"
-          className="home-hero__body"
-          tone="soft"
-          baseDelay={0.12}
-          stagger={0.07}
-          eager
-        >
-          {h.body}
-        </HomeItem>
-        <HomeItem index={5} className="home-hero__actions" baseDelay={0.4} eager>
-            <Link to={routes.contact} className="home-hero__cta">
-              {h.primary}
-            </Link>
-            <Link to={routes.approach} className="home-hero__link">
-              {h.homeSecondary}
-            </Link>
-        </HomeItem>
-      </HomeStagger>
+      <div className="cut__actions">
+        <Link to={routes.contact} className="cut__cta">
+          {h.homePrimary}
+        </Link>
+        <Link to={routes.approach} className="cut__link">
+          {h.homeSecondary}
+        </Link>
+      </div>
     </section>
   )
 }

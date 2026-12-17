@@ -13,8 +13,6 @@ type HeroProps = {
   secondary?: string
   secondaryTo?: string
   image?: string
-  cardLabel?: string
-  cardTags?: string[]
 }
 
 export function Hero({
@@ -26,14 +24,11 @@ export function Hero({
   secondary,
   secondaryTo = routes.approach,
   image = '/media/expertise-hero.jpg',
-  cardLabel,
-  cardTags,
 }: HeroProps = {}) {
   const { t } = useLanguage()
   const reduce = useReducedMotion()
 
   const lines = titleLines ?? t.hero.titleLines
-  const cardItems = cardTags ?? t.home.practiceTags
 
   return (
     <section className="hero">
@@ -95,25 +90,6 @@ export function Hero({
           <div className="hero__frame">
             <img src={image} alt="" className="hero__img" />
           </div>
-
-          <motion.div
-            className="hero__card"
-            initial={reduce ? false : { opacity: 0, y: 16 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={homeTween(0.55, 0.65)}
-          >
-            <p className="font-label text-[10px] font-semibold tracking-[2px] text-bronze uppercase">
-              {cardLabel ?? t.home.practiceLabel}
-            </p>
-            <div className="mt-3 space-y-2">
-              {cardItems.map((tag) => (
-                <div key={tag} className="flex items-center gap-2.5">
-                  <span className="h-1.5 w-1.5 shrink-0 rotate-45 bg-bronzel" />
-                  <span className="text-[13px] text-ink">{tag}</span>
-                </div>
-              ))}
-            </div>
-          </motion.div>
         </motion.div>
       </div>
     </section>

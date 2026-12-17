@@ -102,6 +102,40 @@ export function Experts() {
         </HomeReveal>
       </section>
 
+      <section className="xp-partners" aria-label={e.partnersLabel}>
+        <div className="wrap">
+          <HomeStagger className="xp-partners__head">
+            <HomeItem
+              index={0}
+              as="p"
+              className="ab-eyebrow"
+              tone="soft"
+              baseDelay={0.04}
+              stagger={0.09}
+            >
+              {e.partnersLabel}
+            </HomeItem>
+            <HomeItem
+              index={1}
+              as="h2"
+              className="xp-partners__title"
+              baseDelay={0.04}
+              stagger={0.09}
+            >
+              {e.partnersTitle}
+            </HomeItem>
+          </HomeStagger>
+          <ul className="xp-partners__list">
+            {e.partners.map((partner) => (
+              <li key={partner.name} className="xp-partners__item">
+                <span className="xp-partners__name">{partner.name}</span>
+                <span className="xp-partners__detail">{partner.detail}</span>
+              </li>
+            ))}
+          </ul>
+        </div>
+      </section>
+
       <section className="ct-main" id="application">
         <div className="wrap ct-main__grid">
           <HomeStagger className="ct-aside">

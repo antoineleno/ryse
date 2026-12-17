@@ -31,11 +31,20 @@ export function SectorsPage() {
   // Short labels on cards (mock style); full titles live in numbered sections
   const cardLabels = s.items.map((item) => item.title.split(/[\s&/]+/)[0])
 
-  const cards = s.items.map((item, i) => ({
-    label: cardLabels[i],
-    body: cardBodies[i] ?? item.body,
-    Icon: sectorIcons[i] ?? IconExtractive,
-  }))
+  const cards = s.items.map((item, i) => {
+    const title = item.title.toLowerCase()
+    const id = title.includes('energ') || title.includes('énerg')
+      ? 'energy'
+      : title.includes('secur') || title.includes('sécur')
+        ? 'security'
+        : 'extractive'
+    return {
+      id,
+      label: cardLabels[i],
+      body: cardBodies[i] ?? item.body,
+      Icon: sectorIcons[i] ?? IconExtractive,
+    }
+  })
 
   const problemTitle = (() => {
     const parts = s.eyebrow.split(' ')
@@ -96,7 +105,7 @@ export function SectorsPage() {
 
       <section className="sd-cards-wrap">
         <div className="wrap sd-cards">
-          {cards.map(({ label, body, Icon }, i) => (
+          {cards.map(({ id, label, body, Icon }, i) => (
             <HomeItem
               key={label}
               as="article"
@@ -105,112 +114,16 @@ export function SectorsPage() {
               baseDelay={0.32}
               stagger={0.12}
             >
-              <Icon className="sd-card__icon" />
-              <h2 className="sd-card__title">{label}</h2>
-              <p className="sd-card__body">{body}</p>
+              <Link
+                className="sd-card__link"
+                to={id === 'energy' ? `${routes.projects}#project-energy` : routes.projects}
+              >
+                <Icon className="sd-card__icon" />
+                <h2 className="sd-card__title">{label}</h2>
+                <p className="sd-card__body">{body}</p>
+              </Link>
             </HomeItem>
           ))}
-        </div>
-      </section>
-
-      <section className="sd-statement">
-        <div className="wrap">
-          <HomeReveal as="p" className="sd-statement__text" delay={0.04}>
-            {s.subtitle.includes(':') ? (
-              <>
-                {s.subtitle.slice(0, s.subtitle.indexOf(':') + 1)}{' '}
-                <em>{s.subtitle.slice(s.subtitle.indexOf(':') + 1).trim().replace(/\.$/, '')}</em>.
-              </>
-            ) : (
-              s.subtitle
-            )}
-          </HomeReveal>
-        </div>
-      </section>
-
-      <section className="sd-problem-intro">
-        <div className="wrap">
-          <HomeReveal className="sd-problem-box" delay={0.08}>
-            <h2 className="sd-problem-box__title">{problemTitle}</h2>
-          </HomeReveal>
-        </div>
-      </section>
-
-      {/* 1 — Energy (image + overlapping panel) */}
-      <section className="sd-step sd-step--media">
-        <div className="wrap sd-step__grid">
-          <HomeReveal className="sd-step__media" delay={0.04} tone="soft">
-            <img src={energy.image} alt="" />
-          </HomeReveal>
-          <HomeReveal className="sd-step__panel" delay={0.18}>
-            <p className="sd-step__num" aria-hidden="true">
-              1.
-            </p>
-            <h3 className="sd-step__title">{energy.title}</h3>
-            <hr className="sd-step__rule" />
-            <p className="sd-step__body">{energy.body}</p>
-          </HomeReveal>
-        </div>
-      </section>
-
-      {/* 2 — Extractive (centered, no image) */}
-      <section className="sd-step sd-step--center">
-        <HomeStagger className="wrap sd-step__center">
-          <HomeItem
-            index={0}
-            as="p"
-            className="sd-step__digit"
-            aria-hidden="true"
-            baseDelay={0.05}
-            stagger={0.1}
-          >
-            2
-          </HomeItem>
-          <HomeItem
-            index={1}
-            className="sd-step__head"
-            baseDelay={0.05}
-            stagger={0.1}
-          >
-            <h3 className="sd-step__title">{extractive.title}</h3>
-            <div className="sd-step__rule-row" aria-hidden="true">
-              <span className="sd-step__dot" />
-              <HomeItem
-                as="span"
-                className="sd-step__rule-line"
-                tone="rule"
-                index={0}
-                baseDelay={0.28}
-              />
-            </div>
-          </HomeItem>
-          <HomeItem
-            index={2}
-            as="p"
-            className="sd-step__body"
-            tone="soft"
-            baseDelay={0.05}
-            stagger={0.1}
-          >
-            {extractive.body}
-          </HomeItem>
-        </HomeStagger>
-      </section>
-
-      {/* 3 — Security (image + overlapping panel) */}
-      <section className="sd-step sd-step--media">
-        <div className="wrap sd-step__grid">
-          <HomeReveal className="sd-step__media" delay={0.04} tone="soft">
-            <img src={security.image} alt="" />
-          </HomeReveal>
-          <HomeReveal className="sd-step__panel" delay={0.18}>
-            <p className="sd-step__num" aria-hidden="true">
-              3.
-            </p>
-            <h3 className="sd-step__title">{security.title}</h3>
-            <hr className="sd-step__rule" />
-            <p className="sd-step__body">{security.body}</p>
-          </HomeReveal>
         </div>
       </section>
 
@@ -265,6 +178,92 @@ export function SectorsPage() {
               <p className="sd-enablers__body">{s.finance.body}</p>
             </HomeItem>
           </div>
+        </div>
+      </section>
+
+      <section className="sd-problem-intro">
+        <div className="wrap">
+          <HomeReveal className="sd-problem-box" delay={0.08}>
+            <h2 className="sd-problem-box__title">{problemTitle}</h2>
+          </HomeReveal>
+        </div>
+      </section>
+
+      {/* 1 — Energy (image + overlapping panel) */}
+      <section className="sd-step sd-step--media" id="project-energy">
+        <div className="wrap sd-step__grid">
+          <HomeReveal className="sd-step__media" delay={0.04} tone="soft">
+            <img src={energy.image} alt="" />
+          </HomeReveal>
+          <HomeReveal className="sd-step__panel" delay={0.18}>
+            <p className="sd-step__num" aria-hidden="true">
+              1.
+            </p>
+            <h3 className="sd-step__title">{energy.title}</h3>
+            <hr className="sd-step__rule" />
+            <p className="sd-step__body">{energy.body}</p>
+          </HomeReveal>
+        </div>
+      </section>
+
+      {/* 2 — Extractive (centered, no image) */}
+      <section className="sd-step sd-step--center" id="project-extractive">
+        <HomeStagger className="wrap sd-step__center">
+          <HomeItem
+            index={0}
+            as="p"
+            className="sd-step__digit"
+            aria-hidden="true"
+            baseDelay={0.05}
+            stagger={0.1}
+          >
+            2
+          </HomeItem>
+          <HomeItem
+            index={1}
+            className="sd-step__head"
+            baseDelay={0.05}
+            stagger={0.1}
+          >
+            <h3 className="sd-step__title">{extractive.title}</h3>
+            <div className="sd-step__rule-row" aria-hidden="true">
+              <span className="sd-step__dot" />
+              <HomeItem
+                as="span"
+                className="sd-step__rule-line"
+                tone="rule"
+                index={0}
+                baseDelay={0.28}
+              />
+            </div>
+          </HomeItem>
+          <HomeItem
+            index={2}
+            as="p"
+            className="sd-step__body"
+            tone="soft"
+            baseDelay={0.05}
+            stagger={0.1}
+          >
+            {extractive.body}
+          </HomeItem>
+        </HomeStagger>
+      </section>
+
+      {/* 3 — Security (image + overlapping panel) */}
+      <section className="sd-step sd-step--media" id="project-security">
+        <div className="wrap sd-step__grid">
+          <HomeReveal className="sd-step__media" delay={0.04} tone="soft">
+            <img src={security.image} alt="" />
+          </HomeReveal>
+          <HomeReveal className="sd-step__panel" delay={0.18}>
+            <p className="sd-step__num" aria-hidden="true">
+              3.
+            </p>
+            <h3 className="sd-step__title">{security.title}</h3>
+            <hr className="sd-step__rule" />
+            <p className="sd-step__body">{security.body}</p>
+          </HomeReveal>
         </div>
       </section>
 

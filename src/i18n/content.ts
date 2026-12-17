@@ -17,10 +17,6 @@ export type Content = {
     officeLines: string[]
   }
   home: {
-    practiceLabel: string
-    practiceTitle: string
-    practiceBody: string
-    practiceTags: string[]
     aboutCta: string
     expertiseCta: string
     sectorsCta: string
@@ -79,11 +75,12 @@ export type Content = {
     body: string
     primary: string
     secondary: string
-    /** Shorter CTAs for the home L-frame hero only */
+    /** Shorter CTAs for the home hero only */
     homePrimary: string
     homeSecondary: string
     places: string
     scroll: string
+    beats: { label: string; line: string; place: string; image: string }[]
   }
   about: {
     eyebrow: string
@@ -159,6 +156,7 @@ export type Content = {
       meta: { label: string; value: string }[]
       cta: string
     }
+    list: { tag: string; title: string; body: string; image: string }[]
     closing: {
       eyebrow: string
       title: string
@@ -199,6 +197,9 @@ export type Content = {
     directTitle: string
     directBody: string
     points: { label: string; value: string }[]
+    partnersLabel: string
+    partnersTitle: string
+    partners: { name: string; detail: string }[]
     formLabel: string
     formLead: string
     fields: {
@@ -288,11 +289,6 @@ export const content: Record<Lang, Content> = {
       officeLines: ['Conakry, Guinea', 'Lomé, Togo'],
     },
     home: {
-      practiceLabel: 'Leading practice',
-      practiceTitle: 'Political advisory & policy making.',
-      practiceBody:
-        'Our advice is shaped from inside government. Our leadership has served at the Presidency, in ministries, in Parliament and alongside international institutions.',
-      practiceTags: ['Political strategy', 'Public policy', 'Reform'],
       aboutCta: 'Discover RYSE',
       expertiseCta: 'Explore our expertise',
       sectorsCta: 'Explore our sectors',
@@ -472,6 +468,32 @@ export const content: Record<Lang, Content> = {
       homeSecondary: 'Our approach',
       places: '',
       scroll: 'Scroll to explore',
+      beats: [
+        {
+          label: 'Enter',
+          place: 'The region',
+          line: 'Open the right doors in Guinea and Togo.',
+          image: '/media/home-hero.jpg',
+        },
+        {
+          label: 'Connect',
+          place: 'Lomé',
+          line: 'Reach the institutions and partners that matter.',
+          image: '/media/expertise-hero.jpg',
+        },
+        {
+          label: 'Build',
+          place: 'Energy',
+          line: 'Shape the partnership before capital moves.',
+          image: '/media/projects-gallery-1.jpg',
+        },
+        {
+          label: 'Operate',
+          place: 'Infrastructure',
+          line: 'Stay with the work through delivery.',
+          image: '/media/projects-hero.jpg',
+        },
+      ],
     },
     about: {
       eyebrow: 'About RYSE',
@@ -688,6 +710,26 @@ export const content: Record<Lang, Content> = {
         ],
         cta: 'Discuss a similar mandate',
       },
+      list: [
+        {
+          tag: 'Energy · Togo',
+          title: 'RYSE × Rensource',
+          body: 'A project company in Togo for distributed renewable energy across Francophone Africa.',
+          image: '/media/projects-hero.jpg?v=af1',
+        },
+        {
+          tag: 'Energy · Guinea',
+          title: 'Prepaid electricity',
+          body: 'Co-developing a company selling prepaid power units.',
+          image: '/media/sector-energy.jpg',
+        },
+        {
+          tag: 'Digital · Mali to Togo',
+          title: 'Regional market entry',
+          body: 'A Malian digital group establishing itself in Togo.',
+          image: '/media/home-sector-tech.jpg',
+        },
+      ],
       closing: {
         eyebrow: 'Next mandate',
         title: 'Have a partnership in mind?',
@@ -737,6 +779,39 @@ export const content: Record<Lang, Content> = {
             '20+ years in management and infrastructure delivery',
           ],
         },
+        {
+          name: 'Ama Selom Koffi',
+          role: 'To be confirmed',
+          image: '/media/board-ama-koffi.jpg',
+          bio: 'Placeholder profile. This seat will carry a short biography once the board member is confirmed: background, the institutions they have served, and the judgement they bring to RYSE mandates.',
+          highlights: [
+            'Role and current affiliation, to be confirmed',
+            'Prior public or private mandate, to be confirmed',
+            'Sector focus across West Africa, to be confirmed',
+          ],
+        },
+        {
+          name: 'Ibrahim Touré',
+          role: 'To be confirmed',
+          image: '/media/board-ibrahim-toure.jpg',
+          bio: 'Placeholder profile. The final text will describe how this member reads political and institutional context, and where their experience strengthens the board.',
+          highlights: [
+            'Role and current affiliation, to be confirmed',
+            'Prior public or private mandate, to be confirmed',
+            'Countries of practice, to be confirmed',
+          ],
+        },
+        {
+          name: 'Fatoumata Diallo',
+          role: 'To be confirmed',
+          image: '/media/board-fatoumata-diallo.jpg',
+          bio: 'Placeholder profile. A full biography, portrait and list of responsibilities will replace this text when the fourth board member is named.',
+          highlights: [
+            'Role and current affiliation, to be confirmed',
+            'Prior public or private mandate, to be confirmed',
+            'Contribution to governance, to be confirmed',
+          ],
+        },
       ],
     },
     experts: {
@@ -764,6 +839,14 @@ export const content: Record<Lang, Content> = {
         {
           label: 'Confidentiality',
           value: 'Applications are reviewed privately by the firm.',
+        },
+      ],
+      partnersLabel: 'Partners',
+      partnersTitle: 'Organisations already on mandate with RYSE.',
+      partners: [
+        {
+          name: 'Rensource Distributed Energy',
+          detail: 'Distributed renewable energy · Togo',
         },
       ],
       formLabel: 'Application',
@@ -877,11 +960,6 @@ export const content: Record<Lang, Content> = {
       officeLines: ['Conakry, Guinée', 'Lomé, Togo'],
     },
     home: {
-      practiceLabel: 'Pratique phare',
-      practiceTitle: 'Conseil politique & élaboration des politiques.',
-      practiceBody:
-        'Notre conseil est façonné de l’intérieur de l’État. Notre direction a servi à la Présidence, dans les ministères, au Parlement et aux côtés d’institutions internationales.',
-      practiceTags: ['Stratégie politique', 'Politiques publiques', 'Réforme'],
       aboutCta: 'Découvrir RYSE',
       expertiseCta: 'Découvrir notre expertise',
       sectorsCta: 'Découvrir nos secteurs',
@@ -1061,6 +1139,32 @@ export const content: Record<Lang, Content> = {
       homeSecondary: 'Notre approche',
       places: '',
       scroll: 'Défiler pour explorer',
+      beats: [
+        {
+          label: 'Entrer',
+          place: 'La région',
+          line: 'Ouvrir les bonnes portes en Guinée et au Togo.',
+          image: '/media/home-hero.jpg',
+        },
+        {
+          label: 'Relier',
+          place: 'Lomé',
+          line: 'Rejoindre les institutions et les partenaires qui comptent.',
+          image: '/media/expertise-hero.jpg',
+        },
+        {
+          label: 'Construire',
+          place: 'Énergie',
+          line: 'Structurer le partenariat avant que le capital ne s’engage.',
+          image: '/media/projects-gallery-1.jpg',
+        },
+        {
+          label: 'Opérer',
+          place: 'Infrastructures',
+          line: 'Rester dans l’exécution jusqu’à la livraison.',
+          image: '/media/projects-hero.jpg',
+        },
+      ],
     },
     about: {
       eyebrow: 'À propos de RYSE',
@@ -1278,6 +1382,26 @@ export const content: Record<Lang, Content> = {
         ],
         cta: 'Discuter d’un mandat similaire',
       },
+      list: [
+        {
+          tag: 'Énergie · Togo',
+          title: 'RYSE × Rensource',
+          body: 'Une société de projet au Togo pour l’énergie renouvelable distribuée en Afrique francophone.',
+          image: '/media/projects-hero.jpg?v=af1',
+        },
+        {
+          tag: 'Énergie · Guinée',
+          title: 'Électricité prépayée',
+          body: 'Co-développement d’une société de vente d’unités d’électricité prépayée.',
+          image: '/media/sector-energy.jpg',
+        },
+        {
+          tag: 'Digital · Du Mali au Togo',
+          title: 'Entrée sur un marché régional',
+          body: 'Un groupe digital malien qui s’implante au Togo.',
+          image: '/media/home-sector-tech.jpg',
+        },
+      ],
       closing: {
         eyebrow: 'Prochain mandat',
         title: 'Un partenariat en tête ?',
@@ -1327,6 +1451,39 @@ export const content: Record<Lang, Content> = {
             'Plus de 20 ans en management et livraison d’infrastructures',
           ],
         },
+        {
+          name: 'Ama Selom Koffi',
+          role: 'À confirmer',
+          image: '/media/board-ama-koffi.jpg',
+          bio: 'Profil provisoire. Ce siège portera une courte biographie une fois le membre confirmé : parcours, institutions servies et jugement apporté aux mandats de RYSE.',
+          highlights: [
+            'Fonction et affiliation actuelle, à confirmer',
+            'Mandat public ou privé antérieur, à confirmer',
+            'Secteur d’intervention en Afrique de l’Ouest, à confirmer',
+          ],
+        },
+        {
+          name: 'Ibrahim Touré',
+          role: 'À confirmer',
+          image: '/media/board-ibrahim-toure.jpg',
+          bio: 'Profil provisoire. Le texte définitif décrira la lecture politique et institutionnelle de ce membre, et ce que son expérience apporte au conseil.',
+          highlights: [
+            'Fonction et affiliation actuelle, à confirmer',
+            'Mandat public ou privé antérieur, à confirmer',
+            'Pays de pratique, à confirmer',
+          ],
+        },
+        {
+          name: 'Fatoumata Diallo',
+          role: 'À confirmer',
+          image: '/media/board-fatoumata-diallo.jpg',
+          bio: 'Profil provisoire. Une biographie complète, un portrait et la liste des responsabilités remplaceront ce texte lorsque le quatrième membre sera nommé.',
+          highlights: [
+            'Fonction et affiliation actuelle, à confirmer',
+            'Mandat public ou privé antérieur, à confirmer',
+            'Contribution à la gouvernance, à confirmer',
+          ],
+        },
       ],
     },
     experts: {
@@ -1356,6 +1513,14 @@ export const content: Record<Lang, Content> = {
         {
           label: 'Confidentialité',
           value: 'Les candidatures sont examinées en privé par le cabinet.',
+        },
+      ],
+      partnersLabel: 'Partenaires',
+      partnersTitle: 'Organisations déjà en mandat avec RYSE.',
+      partners: [
+        {
+          name: 'Rensource Distributed Energy',
+          detail: 'Énergie renouvelable distribuée · Togo',
         },
       ],
       formLabel: 'Candidature',
